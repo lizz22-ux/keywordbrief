@@ -1,0 +1,3 @@
+-- 이전 버전: public.users + 고정 UUID 시드 (Auth 마이그레이션 후 테이블 제거됨)
+-- 현재: 회원가입(Supabase Auth) 후 앱에서 검색하면 searches / article_clusters / articles /
+--       company_keyword_stats 가 자동으로 채워집니다. favorite_keywords 는 UI에서 즐겨찾기 추가 시 생성됩니다.
